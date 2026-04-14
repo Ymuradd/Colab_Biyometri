@@ -1,0 +1,1 @@
+print('Biyometri projesi basliyor!')
